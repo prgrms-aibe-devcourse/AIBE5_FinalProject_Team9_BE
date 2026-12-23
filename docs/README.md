@@ -119,11 +119,6 @@
 - 공포 방탈출 외 일반·SF·판타지 등 다양한 장르 테마 확장
 - 실시간 채팅 기반 메이트 모집 고도화
 
----
-
-<div align="center">
-
-**GrimGate** · 문 너머 공포가 당신을 기다립니다.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=531B29&height=90&section=footer" width="100%" alt="GrimGate footer" />
 
