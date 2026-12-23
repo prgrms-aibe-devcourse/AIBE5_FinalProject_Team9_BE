@@ -87,7 +87,7 @@
 ![JWT](https://img.shields.io/badge/JWT-343434?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Google OAuth](https://img.shields.io/badge/Google%20OAuth-343434?style=flat-square&logo=google&logoColor=white)
 
 **Infrastructure & Storage**  
-![Docker](https://img.shields.io/badge/Docker-531B29?style=flat-square&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-531B29?style=flat-square&logo=amazonec2&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-531B29?style=flat-square&logo=amazons3&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-531B29?style=flat-square&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-343434?style=flat-square&logo=nginx&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-531B29?style=flat-square&logo=amazonec2&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-531B29?style=flat-square&logo=amazons3&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-531B29?style=flat-square&logo=githubactions&logoColor=white)
 
 **External API**  
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-343434?style=flat-square&logo=googlegemini&logoColor=white) ![Toss Payments (Test)](https://img.shields.io/badge/Toss%20Payments%20%28Test%29-343434?style=flat-square)
