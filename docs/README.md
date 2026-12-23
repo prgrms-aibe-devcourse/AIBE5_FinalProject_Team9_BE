@@ -75,7 +75,12 @@
 ## 04. 기술 스택
 
 **Frontend**  
-![React](https://img.shields.io/badge/React-531B29?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-531B29?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-531B29?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-531B29?style=flat-square&logo=tailwindcss&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-531B29?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-531B29?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-531B29?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-531B29?style=flat-square&logo=tailwindcss&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-531B29?style=flat-square)
+![Axios](https://img.shields.io/badge/Axios-531B29?style=flat-square&logo=axios&logoColor=white)
 
 **Backend**  
 ![Java 17](https://img.shields.io/badge/Java%2017-343434?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-343434?style=flat-square&logo=springboot&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-343434?style=flat-square&logo=gradle&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-343434?style=flat-square&logo=springsecurity&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-343434?style=flat-square)
